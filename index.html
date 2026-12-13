@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diginet IT Solutions — IT Hardware Sales, Infrastructure &amp; AMC Support | Beyond to Serve</title>
+  <link href="assets/tailwind.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Sticky Corporate Header -->
+    <header class="sticky top-0 z-50 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+        <a href="#hero"
+          class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <img src="assets/img1.png" alt="Diginet IT Solutions — Beyond to Serve" class="h-11 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="#hero" class="font-label text-label-lg text-light-primary border-b-2 border-light-secondary py-1">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="#about"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About Us</span>
+          </a>
+          <a href="#products"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">IT Products</span>
+          </a>
+          <a href="#services"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Our Services</span>
+          </a>
+          <a href="#amc-support"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">AMC Support</span>
+          </a>
+          <a href="#contact"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact Us</span>
+          </a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-gutter-sm shrink-0">
+          <a href="#contact" data-component-id="button-primary" data-component-type="button"
+            data-component-variant="primary"
+            class="inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shadow-sm">
+            <span data-design-text-token="label-lg">Get a Quote</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <button type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+          onclick="const m = document.getElementById(&#39;mobile-nav&#39;); m.hidden = !m.hidden; this.setAttribute(&#39;aria-expanded&#39;, String(!m.hidden));"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" hidden
+        class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md">
+          <a href="#hero" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-primary py-1">Home</a>
+          <a href="#about" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">About Us</a>
+          <a href="#products" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">IT Products</a>
+          <a href="#services" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">Our Services</a>
+          <a href="#amc-support" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">AMC Support</a>
+          <a href="#contact" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">Contact Us</a>
+          <div class="pt-gutter-sm border-t border-light-outline-variant">
+            <a href="#contact" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+              class="w-full inline-flex items-center justify-center rounded bg-light-primary py-2.5 font-label text-label-lg text-light-on-primary">Get
+              a Quote</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- 1. Hero Section -->
+      <section id="hero"
+        class="bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low border-b border-light-outline-variant">
+        <div
+          class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section-sm md:py-section lg:py-section-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div
+              class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1.5">
+              <span class="w-2 h-2 rounded-full bg-brand-fresh" aria-hidden="true"></span>
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">DIGINET IT
+                SOLUTIONS • CHENNAI, INDIA</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg"
+              class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">
+              Your Complete IT Products &amp; Solutions Partner
+            </h1>
+
+            <p data-design-text-token="body-lg"
+              class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              From computers and laptops to networking, security, and IT infrastructure, Diginet IT Solutions provides
+              quality IT products, professional solutions, and reliable AMC support for your business.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+              <a href="#services" data-component-id="button-primary" data-component-type="button"
+                data-component-variant="primary"
+                class="inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary text-light-on-primary px-gutter-xl py-3.5 font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shadow-sm">
+                <span data-design-text-token="label-lg">Explore Our Solutions</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button"
+                data-component-variant="secondary"
+                class="inline-flex items-center justify-center gap-gutter-sm rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-xl py-3.5 font-label text-label-lg transition-colors duration-state-change hover:bg-light-surface-container-low">
+                <span data-design-text-token="label-lg">Contact Us</span>
+              </a>
+            </div>
+
+            <div
+              class="flex flex-wrap items-center gap-gutter-lg pt-gutter-md border-t border-light-outline-variant text-body-sm text-light-on-surface-variant">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-light-secondary"
+                  aria-hidden="true">verified</span>
+                <span>Genuine IT Hardware</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">lan</span>
+                <span>Infrastructure &amp; Security</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-light-secondary"
+                  aria-hidden="true">build_circle</span>
+                <span>Annual Maintenance Contracts</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div
+              class="rounded-xl border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md shadow-md">
+              <img src="assets/img2.png"
+                alt="Diginet IT Solutions — Desktop computers, laptops, monitors, servers, networking switches, printers, and CCTV security cameras"
+                class="w-full h-auto rounded-lg object-cover">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. IT Products We Sell -->
+      <section id="products"
+        class="bg-light-background py-section-sm md:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="max-w-3xl flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">IT HARDWARE
+                SALES</span>
+              <h2 data-design-text-token="display-md"
+                class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                IT Products – Quality Products at Competitive Prices
+              </h2>
+              <p data-design-text-token="body-lg"
+                class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                We supply a wide range of IT hardware products from trusted brands to meet business and individual
+                requirements.
+              </p>
+            </div>
+            <a href="#contact"
+              class="inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary px-gutter-lg py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors shrink-0 self-start md:self-auto">
+              <span>Enquire Now</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-lg items-stretch">
+
+            <!-- 1. Desktop Computers -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrClTIFyACyighk3-J8_xVx2CokpDAIiSNIBVT4_Z8M7lFOPBKnnhaQfHaX6nLzGITDIp9VGIJVyoQP7-wwkkPl7GvhrCw5UfWlJ9adp8XD2Y4HK-vs83WSbjYVAXjTUd10KIcaEwJkTP7VbJWZRb6_SYHjcxDWDqPzMHzC-vRA3bg-FRSzspHn4HrbZG8azQ471OypHfaQCqoJCgytMqta8SaS9BuiH6FMkhXyKD-VkaiUEVU7z"
+                    alt="Desktop Computers" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Desktop Computers</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Business desktops and high-performance workstations for offices and institutions.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Desktop Computers&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 2. Laptops -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrDJkRwYheGIeuhYpY_StsXYqHJo48CE_b3fwZOvFw7y6gzWBBZWW9bhgxDosmdWEZZQzI4zpnkkSV2x_XOvcfyaivjHduOXepKBv4bWwGieYqAYDytBWJFk5NyK4xKKr6KwUCkFYtTnlVJRNL10o7vFQGXPTjTGqsNV3-96GxdKH1QqAxdXWDM8MJnBHN4X31XmvzvCbBvv5EwjnoT-N3J8FF9ZzaybhJEig5xAYI_8qYPL-A4"
+                    alt="Laptops" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Laptops</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Commercial and enterprise laptops from leading global brands for mobile teams.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact" onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Laptops&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 3. Monitors -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrCnjdTRy2SyJwxL5nwAI-KRefAHQsF4ptK4KFzpQ_ygjr_AcAAOHEMGQzktkhPyLzeIxeY9VreaZ6b3CXL095DbR_GTdrT1NbsHmM3UsOcRgyB4vLIHR9Cqj86AxcAoHGBAmhWQoLIqjRCc_qLZ8HrnIBAObtaZqEvHeha7d_ASY4-vX8JhXiUbS6Auou-Nr0e6vNasvCGzaOGId76U0yHjFE5OzROvTuSiffR7BnCDJh2szulI"
+                    alt="Monitors" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Monitors</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Full
+                    HD, QHD, and 4K IPS displays engineered for daily workplace productivity.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact" onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Monitors&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 4. CPUs and Processors -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrBMkdQmbduo1jcsHm8-rF43l0i61msrdCO6ac-W_UDdUjHsSOgglgY9uuMZvPqlKjlpndMChGxvFHFlRZiWDVYwOKlzs9KCU_KADOSrcrWQ3pKM9syAlvwM5OvOQjoBGR1AsTTYaZw5f_TevAAr75-REh2tFaekc-rf3HMZQaDiGSASLiY55PcpM2QoX_U-QN4ae30y59o9GFvjibAOvXwtao3fUGaSR5bXcLBDdiH34Po"
+                    alt="CPUs and Processors" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">CPUs
+                    &amp; Processors</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Genuine Intel and AMD processors for custom builds, upgrades, and workstations.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;CPUs and Processors&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 5. RAM and Memory -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrBXZ20cuYWPLn9-ZkLswdTsLPS1vKcbDKW6nJpgdKu51t4YBMp5XntH8GqIob_L7Tshx03HVkaij3xQX7lQVqT9UoEEHkidgYWDYcxT--xee2EdJhr4bISL2zShXAmcG9gs0wxt7HTPyTzod79lkG-SpeqXf7bLOLR7fhdAk0kl5iW7T0AzfVY1f_0T0kgsSiVbA4BHJak22PvZzX0CWwy_9auiUHLd7aIG3Yftcmpyrdk"
+                    alt="RAM and Memory" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">RAM
+                    &amp; Memory</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Desktop, laptop, and ECC server memory modules to boost system responsiveness.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;RAM and Memory&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 6. Printers -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrC3wZqzprZYvF2w-9xQ49E3l-kRF0XzyucbPD6dCEPtatqsua84_pROPd62rOYQ3eO-S1Hvw0swWzxsxV-lzYNyjv9gtiPGuPkWmrTrRBxtumsCQmuVZLwHW_dMAtrVvtgcDRiDLMI423kawW4bjpFoc5UZjfZg7JFRkC739zR0BgQJ4axwfs-ue5qnqQ6EsVf9js0rNT6sIhHgGbegTITVeOW9rc0UW7OUdk_2SkJEvG0lRNiJ"
+                    alt="Printers" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Printers</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Laser, inkjet, and multifunction office printers along with genuine toners and spares.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact" onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Printers&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 7. Computer Accessories -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrB10Jd1QGH71e__Ai7_XxfoEFht5lEhbqBf4JoVcSnDSNGWcu_WXI_6HbfpnhruqZPgHAPBhj05EwM8chlZ_zBQ_6YMMKVlJHMvEcwaRHt5IY-GES-brH17_fMHc9laGw4d7GpodVys-6vlBEUujxJ8t6wBXxmmCGPzhW11TENSlL9vxqv19jP_4zEdXnw_6MRX_gm56iPk60UBfEpvPxGzDu4ncn_AFJjR4lZWHNyXPhAX_6XDiK4uNMo"
+                    alt="Computer Accessories" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Computer Accessories</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Keyboards, mice, docking stations, headsets, cables, and laptop peripherals.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Computer Accessories&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 8. Servers and Storage -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrCDiCicW04Tn4CzEhzYWGXOhA0_HqQelUZFzVpZ3y8y-PY1N0W5hO5lwF5JTMlg33fQ38Mn04mc-iCsRi3Ul7cPCf7H3D7aTD-yt2O2rikdmOAoaC4kIGBJtmhffm1zNcNX_C58WmviflA-ujdmyFD8BgFAwIJG1dzXXwkqo8VIT25ciPFthTXjsj9wZZmOxZMyjwEE94vmwY_77H5VAlJsQOgNnu19Oc-psNoRAsC0HUtWcjw"
+                    alt="Servers and Storage" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Servers &amp; Storage</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Rack
+                    and tower servers, NAS storage, SSDs, and enterprise backup drives.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Servers and Storage&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 9. Networking Products -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrCgcxZK5v7ka5SB-3DenpiZctXdvy3oHw_LpbDcUAjPC0EuBYvGFaLtt7IdIsugg2QgzBithrnopJes0KXsTb3AiMjx5K7uUDsbzS5dmoCwDQklXSkYZGy1lZOAEwrhTDEmNaxFpYds36DciaRJWNtn8rXvhDcvtEMTl5hDehUgSuq7csYs5JFYYx-80l7tIVk8dXBIF0YCv7RVCYMbbW_eu6QgJL-XYYJ2Naq7_eqPrwT4UKSvL8SFWQ"
+                    alt="Networking Products" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                    Networking Products</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                    Managed switches, enterprise routers, Wi-Fi access points, and structured cabling.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Networking Products&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 10. Other IT Hardware Products -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden shadow-sm flex flex-col justify-between transition-all duration-state-change hover:border-light-secondary hover:shadow-md">
+              <div>
+                <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden">
+                  <img
+                    src="https://lh3.googleusercontent.com/aida/ALJJyrCrJAiBjAQbeVUpkp_JAe3Q06h98RFI3caAjzZK_VZ2huMZURpQUb9ieMAP2VAtQz_KyXdjrrrrl6iaGwWE5itKI_1zQ9i5jeUk9anRvcgq8Nt3GvbAAyHmUzT8edoLLt-d0MKXh1hWNG_qY8tbjPsqnf9zZjSZ4Z7zA_JHd_wWGOMq6p-dPEQXotpJWFMzesdfFTffZftxNDVxs-Aud0tcF1DzbeN-X7uhp5N4huq1M3gwZe0Eng"
+                    alt="Other IT Hardware Products" class="w-full h-full object-cover">
+                </div>
+                <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Other
+                    IT Hardware</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">UPS
+                    power backups, CCTV cameras, biometric terminals, and server racks.</p>
+                </div>
+              </div>
+              <div class="px-gutter-md pb-gutter-md">
+                <a href="#contact"
+                  onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;Other IT Hardware Products&#39;"
+                  class="w-full inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary py-2 font-label text-label-md hover:bg-brand-fresh-soft hover:border-light-secondary transition-colors">
+                  <span>Enquire Now</span>
+                </a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. Our IT Services & Solutions (10 Categories) -->
+      <section id="services"
+        class="bg-light-surface py-section-sm md:py-section lg:py-section-lg border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">END-TO-END
+              CAPABILITIES</span>
+            <h2 data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              Our IT Services &amp; Solutions
+            </h2>
+            <p data-design-text-token="body-lg"
+              class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Comprehensive IT infrastructure, security, cloud, and maintenance services tailored for offices, SMEs,
+              educational institutions, and growing organizations.
+            </p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-lg items-stretch">
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">computer</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">IT
+                  Hardware</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Desktops, Laptops, Servers, Workstations, Monitors &amp; Accessories.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">lan</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Networking Solutions</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">LAN,
+                  Wi-Fi, Structured Cabling, Router &amp; Switch Installation.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">videocam</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">CCTV
+                  &amp; Security Solutions</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IP
+                  Cameras, NVR/DVR, Video Surveillance &amp; Access Control.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">fingerprint</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">
+                  Biometric &amp; Attendance</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Biometric Devices, Face Recognition, Attendance &amp; Shift Management.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">print</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Printer
+                  Solutions</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Printer
+                  Sales, Service, Toner Refilling, AMC &amp; Spare Parts.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">security</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Firewall
+                  &amp; Cyber Security</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Firewall Installation, VPN, Network Security &amp; Endpoint Protection.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">groups</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Software
+                  Solutions</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Payroll, HR Management, Attendance &amp; Employee Self-Service Portal.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">cloud_upload</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">Cloud
+                  &amp; Data Solutions</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                  Microsoft 365, Cloud Backup, Data Migration &amp; Recovery.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">handyman</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">IT
+                  Support &amp; AMC</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Onsite
+                  &amp; Remote Support, Preventive Maintenance &amp; Annual Maintenance Contracts.</p>
+              </div>
+            </article>
+
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated"
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col gap-gutter-md hover:border-light-secondary transition-colors">
+              <div class="w-11 h-11 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">IT
+                  Consulting</h3>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">IT
+                  Infrastructure Planning, System Integration &amp; Technology Advisory.</p>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. AMC & IT Support Section -->
+      <section id="amc-support"
+        class="bg-light-primary text-light-on-primary py-section-sm md:py-section border-b border-light-outline-variant">
+        <div
+          class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md"
+              class="font-label text-label-md text-light-on-primary-container">ANNUAL MAINTENANCE &amp; SUPPORT</span>
+            <h2 data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-primary text-balance">
+              Reliable AMC &amp; Maintenance Support for Your IT Infrastructure
+            </h2>
+            <p data-design-text-token="body-lg"
+              class="font-body text-body-lg text-light-on-primary-container text-pretty">
+              Keep your IT systems running smoothly with our reliable Annual Maintenance Contract and technical support
+              services. We provide maintenance and support for computers, laptops, printers, networking equipment, CCTV
+              systems, and other IT-related products.
+            </p>
+            <div class="pt-gutter-xs">
+              <a href="#contact"
+                onclick="document.getElementById(&#39;interest-select&#39;).value=&#39;AMC &amp; IT Support&#39;"
+                class="inline-flex items-center justify-center gap-gutter-sm rounded bg-brand-fresh text-light-primary px-gutter-xl py-3.5 font-label text-label-lg hover:bg-light-secondary transition-colors shadow-sm">
+                <span data-design-text-token="label-lg">Get AMC Support</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <div
+              class="rounded-lg border border-light-on-primary-container/30 bg-light-primary-container p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-brand-fresh shrink-0"
+                aria-hidden="true">contract</span>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-primary">Annual Maintenance Contracts</h3>
+                <p class="text-body-sm text-light-on-primary-container">Structured coverage for desktops, laptops,
+                  servers, and peripherals.</p>
+              </div>
+            </div>
+
+            <div
+              class="rounded-lg border border-light-on-primary-container/30 bg-light-primary-container p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-brand-fresh shrink-0"
+                aria-hidden="true">event_repeat</span>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-primary">Preventive Maintenance</h3>
+                <p class="text-body-sm text-light-on-primary-container">Scheduled health checks to prevent unexpected
+                  hardware downtime.</p>
+              </div>
+            </div>
+
+            <div
+              class="rounded-lg border border-light-on-primary-container/30 bg-light-primary-container p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-brand-fresh shrink-0"
+                aria-hidden="true">troubleshoot</span>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-primary">Hardware Troubleshooting</h3>
+                <p class="text-body-sm text-light-on-primary-container">Rapid diagnostics for component failures,
+                  upgrades, and OS issues.</p>
+              </div>
+            </div>
+
+            <div
+              class="rounded-lg border border-light-on-primary-container/30 bg-light-primary-container p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-brand-fresh shrink-0"
+                aria-hidden="true">support_agent</span>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-primary">Onsite &amp; Remote Support</h3>
+                <p class="text-body-sm text-light-on-primary-container">Prompt engineer visits across Chennai paired
+                  with remote helpdesk assistance.</p>
+              </div>
+            </div>
+
+            <div
+              class="rounded-lg border border-light-on-primary-container/30 bg-light-primary-container p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-brand-fresh shrink-0"
+                aria-hidden="true">build</span>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-primary">Repair and Maintenance</h3>
+                <p class="text-body-sm text-light-on-primary-container">Component replacement, printer servicing, and
+                  spare-part coordination.</p>
+              </div>
+            </div>
+
+            <div
+              class="rounded-lg border border-light-on-primary-container/30 bg-light-primary-container p-gutter-lg flex items-start gap-gutter-md">
+              <span class="material-symbols-outlined text-headline-md text-brand-fresh shrink-0"
+                aria-hidden="true">router</span>
+              <div>
+                <h3 class="font-headline text-title-md text-light-on-primary">IT Infrastructure Support</h3>
+                <p class="text-body-sm text-light-on-primary-container">Ongoing monitoring and upkeep for networks,
+                  firewalls, and CCTV systems.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Why Choose Diginet IT Solutions? -->
+      <section id="why-choose-us"
+        class="bg-light-surface-container-low py-section-sm md:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="max-w-2xl flex flex-col gap-gutter-sm">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">OUR
+              ADVANTAGE</span>
+            <h2 data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-surface">
+              Why Choose Diginet IT Solutions?
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+            <article
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+              <div
+                class="w-11 h-11 rounded bg-brand-fresh-soft text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">verified</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Quality
+                  Products</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">100%
+                  genuine IT hardware, peripherals, and components sourced from trusted global brands.</p>
+              </div>
+            </article>
+
+            <article
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+              <div
+                class="w-11 h-11 rounded bg-brand-fresh-soft text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sell</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                  Competitive Pricing</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Transparent commercial quotes tailored for single-unit orders and bulk corporate procurement.</p>
+              </div>
+            </article>
+
+            <article
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+              <div
+                class="w-11 h-11 rounded bg-brand-fresh-soft text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">bolt</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">Fast
+                  Response &amp; Support</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Quick
+                  turnaround on technical support tickets, remote troubleshooting, and onsite visits.</p>
+              </div>
+            </article>
+
+            <article
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+              <div
+                class="w-11 h-11 rounded bg-brand-fresh-soft text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">engineering</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                  Experienced Team</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Skilled
+                  hardware engineers and networking specialists dedicated to reliable execution.</p>
+              </div>
+            </article>
+
+            <article
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+              <div
+                class="w-11 h-11 rounded bg-brand-fresh-soft text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">tune</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                  Customized Solutions</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">IT
+                  hardware configurations, networks, and AMC plans designed around your exact environment.</p>
+              </div>
+            </article>
+
+            <article
+              class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex items-start gap-gutter-md">
+              <div
+                class="w-11 h-11 rounded bg-brand-fresh-soft text-light-primary flex items-center justify-center shrink-0">
+                <span class="material-symbols-outlined text-headline-md" aria-hidden="true">handshake</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                  Long-Term Partnership</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Dependable post-sales support and lifecycle care to keep your business running smoothly.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. About Us -->
+      <section id="about" class="bg-light-background py-section-sm md:py-section border-b border-light-outline-variant">
+        <div
+          class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-md">
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">ABOUT
+              US</span>
+            <h2 data-design-text-token="display-md"
+              class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              Your Trusted Partner for IT Products &amp; Technology Solutions
+            </h2>
+            <p data-design-text-token="body-lg"
+              class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              Diginet IT Solutions is committed to delivering quality IT products, dependable technology solutions, and
+              professional maintenance support. From supplying essential IT hardware to supporting business IT
+              infrastructure, we help customers keep their technology reliable and productive.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5">
+            <div
+              class="rounded-xl border border-light-outline-variant bg-light-surface p-gutter-xl flex flex-col gap-gutter-md">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">ORGANIZATIONS
+                WE SERVE</span>
+              <div class="grid grid-cols-2 gap-gutter-sm">
+                <div
+                  class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary"
+                    aria-hidden="true">business</span>
+                  <span class="font-label text-label-md text-light-on-surface">SMEs &amp; Startups</span>
+                </div>
+                <div
+                  class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary"
+                    aria-hidden="true">corporate_fare</span>
+                  <span class="font-label text-label-md text-light-on-surface">Corporate Offices</span>
+                </div>
+                <div
+                  class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary"
+                    aria-hidden="true">school</span>
+                  <span class="font-label text-label-md text-light-on-surface">Schools &amp; Colleges</span>
+                </div>
+                <div
+                  class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-md flex items-center gap-gutter-sm">
+                  <span class="material-symbols-outlined text-title-lg text-light-secondary"
+                    aria-hidden="true">account_balance</span>
+                  <span class="font-label text-label-md text-light-on-surface">Organizations &amp; NGOs</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Contact Us -->
+      <section id="contact" class="bg-light-surface py-section-sm md:py-section">
+        <div
+          class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-secondary">CONTACT
+                US</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">
+                Get in Touch with Diginet IT Solutions
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                Request a hardware quote, schedule an IT infrastructure consultation, or enquire about Annual
+                Maintenance Contracts for your office.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <a href="https://wa.me/919445216987" target="_blank" rel="noopener"
+                class="inline-flex items-center justify-center gap-gutter-xs rounded bg-light-secondary text-light-on-secondary px-gutter-lg py-3 font-label text-label-lg hover:bg-light-primary transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span>WhatsApp Enquiry</span>
+              </a>
+              <a href="tel:9445216987"
+                class="inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-lg py-3 font-label text-label-lg hover:bg-light-surface-container-low transition-colors">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span>Call Now</span>
+              </a>
+            </div>
+
+            <div
+              class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0"
+                  aria-hidden="true">call</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface-variant">Phone</span>
+                  <a href="tel:9445216987" data-design-text-token="title-md"
+                    class="font-headline text-title-md text-light-on-surface tabular-nums hover:text-light-primary">9445216987</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0"
+                  aria-hidden="true">mail</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface-variant">Email</span>
+                  <a href="mailto:info@diginetitsolutions.com" data-design-text-token="title-md"
+                    class="font-headline text-title-md text-light-on-surface hover:text-light-primary">info@diginetitsolutions.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0"
+                  aria-hidden="true">language</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface-variant">Website</span>
+                  <a href="https://www.diginetitsolutions.com" target="_blank" rel="noopener"
+                    data-design-text-token="title-md"
+                    class="font-headline text-title-md text-light-on-surface hover:text-light-primary">www.diginetitsolutions.com</a>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-headline-md text-light-secondary shrink-0"
+                  aria-hidden="true">location_on</span>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface-variant">Address</span>
+                  <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">
+                    22, Maheswar Enclave, Flat No J, 1st Floor, 2nd Block, Reddy Street, Virugambakkam, Chennai -
+                    600092.
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7">
+            <form id="contact-form"
+              class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-gutter-md">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md"
+                    class="font-label text-label-md text-light-on-surface">Name</span>
+                  <input type="text" name="name" required placeholder="Your full name"
+                    class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Company
+                    Name</span>
+                  <input type="text" name="company" placeholder="Organization or business name"
+                    class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone
+                    Number</span>
+                  <input type="tel" name="phone" required placeholder="Your phone number"
+                    class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+                <label class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Email
+                    Address</span>
+                  <input type="email" name="email" required placeholder="you@company.com"
+                    class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                </label>
+              </div>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Product /
+                  Service Interested In</span>
+                <select id="interest-select" name="interest"
+                  class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20">
+                  <option value="Desktop Computers">Desktop Computers</option>
+                  <option value="Laptops">Laptops</option>
+                  <option value="Monitors">Monitors</option>
+                  <option value="CPUs and Processors">CPUs and Processors</option>
+                  <option value="RAM and Memory">RAM and Memory</option>
+                  <option value="Printers">Printers</option>
+                  <option value="Computer Accessories">Computer Accessories</option>
+                  <option value="Servers and Storage">Servers and Storage</option>
+                  <option value="Networking Products">Networking Products</option>
+                  <option value="Other IT Hardware Products">Other IT Hardware Products</option>
+                  <option value="Networking &amp; Infrastructure">Networking &amp; IT Infrastructure</option>
+                  <option value="CCTV &amp; Security">CCTV, Biometric &amp; Security Solutions</option>
+                  <option value="AMC &amp; IT Support">AMC &amp; IT Support</option>
+                </select>
+              </label>
+
+              <label class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-md"
+                  class="font-label text-label-md text-light-on-surface">Message</span>
+                <textarea name="message" rows="4"
+                  placeholder="Share your hardware requirements, quantities, or AMC support details..."
+                  class="rounded border border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-2.5 text-body-md text-light-on-surface focus:border-light-primary focus:ring-2 focus:ring-light-primary/20"></textarea>
+              </label>
+
+              <div id="form-success" hidden
+                class="rounded bg-brand-fresh-soft border border-light-secondary px-gutter-md py-3 text-body-sm text-light-primary">
+                Opening WhatsApp with your enquiry details. Please tap Send in WhatsApp to complete your enquiry.
+                <a id="whatsapp-fallback" href="https://wa.me/919445216987" target="_blank" rel="noopener"
+                  class="underline font-medium ml-1">Open WhatsApp</a>
+              </div>
+
+              <button type="submit"
+                class="inline-flex items-center justify-center gap-gutter-sm rounded bg-light-primary text-light-on-primary px-gutter-xl py-3.5 font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span data-design-text-token="label-lg">Send Enquiry</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">send</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-charcoal text-light-inverse-on-surface border-t border-light-outline-variant">
+      <div
+        class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section-sm grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="inline-block bg-light-surface-container-lowest rounded p-2 self-start">
+            <img src="assets/img1.png" alt="Diginet IT Solutions — Beyond to Serve" class="h-10 w-auto object-contain">
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant max-w-xs">
+            Beyond to Serve — Your trusted partner in Chennai for IT hardware sales, networking, security solutions, and
+            Annual Maintenance Contracts.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Navigation</h3>
+          <a href="#hero" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Home</a>
+          <a href="#about" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">About Us</a>
+          <a href="#products" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">IT
+            Products</a>
+          <a href="#services" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Our
+            Services</a>
+          <a href="#amc-support" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">AMC
+            Support</a>
+          <a href="#contact" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Contact
+            Us</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Key Services</h3>
+          <a href="#services" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">IT Hardware
+            Sales</a>
+          <a href="#services" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Networking
+            &amp; Wi-Fi Solutions</a>
+          <a href="#services" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">CCTV &amp;
+            Biometric Security</a>
+          <a href="#services" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Firewall
+            &amp; Cyber Security</a>
+          <a href="#amc-support" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Annual
+            Maintenance Contracts</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Contact Details
+          </h3>
+          <span class="text-body-sm text-dark-on-surface-variant tabular-nums">Phone: 9445216987</span>
+          <span class="text-body-sm text-dark-on-surface-variant">Email: info@diginetitsolutions.com</span>
+          <span class="text-body-sm text-dark-on-surface-variant">Web: www.diginetitsolutions.com</span>
+          <span class="text-body-sm text-dark-on-surface-variant">22, Maheswar Enclave, Flat No J, 1st Floor, 2nd Block,
+            Reddy Street, Virugambakkam, Chennai - 600092</span>
+        </div>
+      </div>
+
+      <div class="border-t border-dark-outline-variant py-gutter-md">
+        <div
+          class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-sm text-dark-on-surface-variant">
+          <span>© 2026 Diginet IT Solutions. All rights reserved.</span>
+          <span>Beyond to Serve</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      const form = document.getElementById('contact-form');
+      if (!form) return;
+
+      const successBanner = document.getElementById('form-success');
+      const fallbackLink = document.getElementById('whatsapp-fallback');
+      const whatsappNumber = '919445216987';
+
+      form.addEventListener('submit', function (event) {
+        event.preventDefault();
+
+        const data = new FormData(form);
+        const getVal = (key) => String(data.get(key) || '').trim();
+
+        const lines = [
+          'New Website Enquiry - Diginet IT Solutions',
+          'Name: ' + getVal('name'),
+          'Company: ' + (getVal('company') || 'N/A'),
+          'Phone: ' + getVal('phone'),
+          'Email: ' + getVal('email'),
+          'Product / Service: ' + getVal('interest'),
+          'Message: ' + (getVal('message') || 'N/A')
+        ];
+
+        const whatsappUrl = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
+
+        if (fallbackLink) {
+          fallbackLink.href = whatsappUrl;
+        }
+        if (successBanner) {
+          successBanner.hidden = false;
+        }
+
+        const popup = window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
+        if (!popup) {
+          window.location.href = whatsappUrl;
+        }
+
+        form.reset();
+      });
+    })();
+  </script>
+
+</body>
+
+</html>
