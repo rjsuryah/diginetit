@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services &amp; Applications — Diginet IT Solutions | Beyond to Serve</title>
+  <link href="assets/tailwind.css" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500;600&amp;display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block"
+    rel="stylesheet">
+  <style>
+    .material-symbols-outlined,
+    .material-symbols-rounded,
+    .material-symbols-sharp,
+    .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+
+<body class="bg-light-background text-light-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Corporate Header -->
+    <header class="sticky top-0 z-50 bg-light-surface-container-lowest border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg h-20 flex items-center justify-between gap-gutter-md">
+        <a href="index.html#hero"
+          class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <img src="assets/img1.png" alt="Diginet IT Solutions — Beyond to Serve" class="h-11 w-auto object-contain">
+        </a>
+
+        <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-gutter-lg">
+          <a href="index.html#hero"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Home</span>
+          </a>
+          <a href="index.html#about"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">About Us</span>
+          </a>
+          <a href="index.html#products"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">IT Products</span>
+          </a>
+          <a href="services.html" class="font-label text-label-lg text-light-primary border-b-2 border-light-secondary py-1">
+            <span data-design-text-token="label-lg">Services</span>
+          </a>
+          <a href="index.html#amc-support"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">AMC Support</span>
+          </a>
+          <a href="index.html#contact"
+            class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Contact Us</span>
+          </a>
+        </nav>
+
+        <div class="hidden md:flex items-center gap-gutter-sm shrink-0">
+          <a href="index.html#contact" data-component-id="button-primary" data-component-type="button"
+            data-component-variant="primary"
+            class="inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-lg transition-colors duration-state-change hover:bg-light-primary-container shadow-sm">
+            <span data-design-text-token="label-lg">Get a Quote</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <button type="button" aria-label="Toggle navigation menu" aria-expanded="false"
+          onclick="const m = document.getElementById(&#39;mobile-nav&#39;); m.hidden = !m.hidden; this.setAttribute(&#39;aria-expanded&#39;, String(!m.hidden));"
+          class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant text-light-on-surface hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-nav" hidden
+        class="lg:hidden border-t border-light-outline-variant bg-light-surface-container-lowest px-gutter-md py-gutter-lg">
+        <nav class="flex flex-col gap-gutter-md">
+          <a href="index.html#hero" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">Home</a>
+          <a href="index.html#about" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">About Us</a>
+          <a href="index.html#products" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">IT Products</a>
+          <a href="services.html" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-primary py-1">Services</a>
+          <a href="index.html#amc-support" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">AMC Support</a>
+          <a href="index.html#contact" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+            class="font-label text-label-lg text-light-on-surface-variant py-1">Contact Us</a>
+          <div class="pt-gutter-sm border-t border-light-outline-variant">
+            <a href="index.html#contact" onclick="document.getElementById(&#39;mobile-nav&#39;).hidden = true"
+              class="w-full inline-flex items-center justify-center rounded bg-light-primary py-2.5 font-label text-label-lg text-light-on-primary">Get
+              a Quote</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header -->
+      <section class="bg-gradient-to-b from-light-surface-container-lowest via-light-surface to-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section-sm md:py-section flex flex-col gap-gutter-md">
+          <div class="inline-flex items-center gap-gutter-sm self-start rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1.5">
+            <span class="w-2 h-2 rounded-full bg-brand-fresh" aria-hidden="true"></span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">CLOUD SERVICES &amp; APPLICATIONS</span>
+          </div>
+
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg">
+            <div class="max-w-3xl flex flex-col gap-gutter-sm">
+              <h1 data-design-text-token="display-md"
+                class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+                Applications &amp; Hosted Subdomains
+              </h1>
+              <p data-design-text-token="body-lg"
+                class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                Launch Diginet IT Solutions platforms, ERP, workflow automation, synchronization, and API endpoints hosted on <span class="font-medium text-light-primary">santhoshkrish.space</span>.
+              </p>
+            </div>
+
+            <a href="index.html#hero"
+              class="inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-lg py-3 font-label text-label-lg hover:bg-light-surface-container-low transition-colors shrink-0 self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_back</span>
+              <span>Back to Home</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Applications Grid -->
+      <section class="bg-light-background py-section-sm md:py-section border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col gap-gutter-xl">
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter-lg items-stretch">
+
+            <!-- 1. Digiserve FSM App -->
+            <article class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg hover:border-light-secondary hover:shadow-md transition-all">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">support_agent</span>
+                  </div>
+                  <span class="rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1 font-label text-label-md text-light-primary">Field Service</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                    Digiserve FSM App
+                  </h2>
+                  <p class="font-body text-body-sm text-light-secondary">app.santhoshkrish.space</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-1">
+                    Field Service Management portal for managing customer tickets, AMC visits, technician schedules, and service reports.
+                  </p>
+                </div>
+              </div>
+              <a href="https://app.santhoshkrish.space" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary py-2.5 px-gutter-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span>Open Digiserve App</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </article>
+
+            <!-- 2. ERPNext -->
+            <article class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg hover:border-light-secondary hover:shadow-md transition-all">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">domain</span>
+                  </div>
+                  <span class="rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1 font-label text-label-md text-light-primary">ERP System</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                    ERPNext
+                  </h2>
+                  <p class="font-body text-body-sm text-light-secondary">erp.santhoshkrish.space</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-1">
+                    Enterprise resource planning suite for hardware inventory, quotations, purchase orders, invoicing, and accounting.
+                  </p>
+                </div>
+              </div>
+              <a href="https://erp.santhoshkrish.space" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary py-2.5 px-gutter-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span>Open ERPNext</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </article>
+
+            <!-- 3. n8n Automation -->
+            <article class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg hover:border-light-secondary hover:shadow-md transition-all">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">account_tree</span>
+                  </div>
+                  <span class="rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1 font-label text-label-md text-light-primary">Automation</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                    n8n Automation
+                  </h2>
+                  <p class="font-body text-body-sm text-light-secondary">n8n.santhoshkrish.space</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-1">
+                    Workflow automation platform orchestrating webhooks, alerts, scheduled jobs, and cross-system integrations.
+                  </p>
+                </div>
+              </div>
+              <a href="https://n8n.santhoshkrish.space" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary py-2.5 px-gutter-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span>Open n8n</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </article>
+
+            <!-- 4. Veynix Sync Server -->
+            <article class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg hover:border-light-secondary hover:shadow-md transition-all">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">sync</span>
+                  </div>
+                  <span class="rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1 font-label text-label-md text-light-primary">Sync Service</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                    Veynix Sync Server
+                  </h2>
+                  <p class="font-body text-body-sm text-light-secondary">sync.santhoshkrish.space</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-1">
+                    Dedicated synchronization service for reliable data replication and background updates across connected clients.
+                  </p>
+                </div>
+              </div>
+              <a href="https://sync.santhoshkrish.space" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary py-2.5 px-gutter-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span>Open Sync Server</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </article>
+
+            <!-- 5. Digiserve API -->
+            <article class="h-full rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg shadow-sm flex flex-col justify-between gap-gutter-lg hover:border-light-secondary hover:shadow-md transition-all">
+              <div class="flex flex-col gap-gutter-md">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <div class="w-12 h-12 rounded-md bg-brand-fresh-soft text-light-primary flex items-center justify-center">
+                    <span class="material-symbols-outlined text-headline-md" aria-hidden="true">api</span>
+                  </div>
+                  <span class="rounded-full bg-brand-fresh-soft border border-light-outline-variant px-gutter-md py-1 font-label text-label-md text-light-primary">Backend API</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                    Digiserve API
+                  </h2>
+                  <p class="font-body text-body-sm text-light-secondary">api.santhoshkrish.space</p>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant pt-1">
+                    Core REST API service powering Digiserve FSM applications, service integrations, and authenticated endpoints.
+                  </p>
+                </div>
+              </div>
+              <a href="https://api.santhoshkrish.space" target="_blank" rel="noopener noreferrer"
+                class="w-full inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary py-2.5 px-gutter-md font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span>Open API Endpoint</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              </a>
+            </article>
+
+          </div>
+
+          <!-- Secondary CTA Bar -->
+          <div class="rounded-lg border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg md:p-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-md shadow-sm">
+            <div class="flex flex-col gap-gutter-xs">
+              <h2 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">
+                Looking for IT Hardware, Networking, CCTV, or AMC Support?
+              </h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">
+                Explore our full suite of on-site IT infrastructure services or contact our team for a custom quote.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-sm shrink-0">
+              <a href="index.html#services"
+                class="inline-flex items-center justify-center gap-gutter-xs rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-primary px-gutter-lg py-2.5 font-label text-label-lg hover:bg-light-surface-container-low transition-colors">
+                <span>On-Site IT Services</span>
+              </a>
+              <a href="index.html#contact"
+                class="inline-flex items-center justify-center gap-gutter-xs rounded bg-light-primary text-light-on-primary px-gutter-lg py-2.5 font-label text-label-lg hover:bg-light-primary-container transition-colors">
+                <span>Contact Us</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-charcoal text-light-inverse-on-surface border-t border-light-outline-variant">
+      <div
+        class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg py-section-sm grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-gutter-xl">
+        <div class="lg:col-span-4 flex flex-col gap-gutter-md">
+          <div class="inline-block bg-light-surface-container-lowest rounded p-2 self-start">
+            <img src="assets/img1.png" alt="Diginet IT Solutions — Beyond to Serve" class="h-10 w-auto object-contain">
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-dark-on-surface-variant max-w-xs">
+            Beyond to Serve — Your trusted partner in Chennai for IT hardware sales, networking, security solutions, and
+            Annual Maintenance Contracts.
+          </p>
+        </div>
+
+        <div class="lg:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Navigation</h3>
+          <a href="index.html#hero" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Home</a>
+          <a href="index.html#about" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">About Us</a>
+          <a href="index.html#products" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">IT Products</a>
+          <a href="services.html" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Services</a>
+          <a href="index.html#amc-support" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">AMC Support</a>
+          <a href="index.html#contact" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Contact Us</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Applications</h3>
+          <a href="https://app.santhoshkrish.space" target="_blank" rel="noopener noreferrer" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Digiserve FSM App</a>
+          <a href="https://erp.santhoshkrish.space" target="_blank" rel="noopener noreferrer" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">ERPNext</a>
+          <a href="https://n8n.santhoshkrish.space" target="_blank" rel="noopener noreferrer" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">n8n Automation</a>
+          <a href="https://sync.santhoshkrish.space" target="_blank" rel="noopener noreferrer" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Veynix Sync Server</a>
+          <a href="https://api.santhoshkrish.space" target="_blank" rel="noopener noreferrer" class="text-body-sm text-dark-on-surface-variant hover:text-light-on-primary">Digiserve API</a>
+        </div>
+
+        <div class="lg:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-primary">Contact Details</h3>
+          <span class="text-body-sm text-dark-on-surface-variant tabular-nums">Phone: 9445216987</span>
+          <span class="text-body-sm text-dark-on-surface-variant">Email: info@diginetitsolutions.com</span>
+          <span class="text-body-sm text-dark-on-surface-variant">Web: www.diginetitsolutions.com</span>
+          <span class="text-body-sm text-dark-on-surface-variant">22, Maheswar Enclave, Flat No J, 1st Floor, 2nd Block,
+            Reddy Street, Virugambakkam, Chennai - 600092</span>
+        </div>
+      </div>
+
+      <div class="border-t border-dark-outline-variant py-gutter-md">
+        <div
+          class="max-w-7xl mx-auto px-gutter-md md:px-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-sm text-body-sm text-dark-on-surface-variant">
+          <span>© 2026 Diginet IT Solutions. All rights reserved.</span>
+          <span>Beyond to Serve</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+</body>
+
+</html>
